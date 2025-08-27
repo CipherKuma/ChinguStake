@@ -276,10 +276,10 @@ function App() {
             className="flex items-center gap-2 px-3 py-2 bg-gradient-to-r from-yellow-400 to-orange-400 hover:from-yellow-500 hover:to-orange-500 text-white rounded-full text-sm font-medium whitespace-nowrap shadow-lg transition-all"
             data-testid="daily-rewards-button"
           >
-            🎁 Daily Rewards
+            🎁 {t('quickActions.dailyRewards', 'Daily Rewards')}
             {currentStreak > 0 && (
               <span className="bg-white/20 px-2 py-0.5 rounded-full text-xs">
-                {currentStreak} day streak
+                {t('quickActions.streak', { days: currentStreak })}
               </span>
             )}
           </button>
@@ -288,21 +288,21 @@ function App() {
             className="flex items-center gap-2 px-3 py-2 bg-gradient-to-r from-purple-400 to-pink-400 hover:from-purple-500 hover:to-pink-500 text-white rounded-full text-sm font-medium whitespace-nowrap shadow-lg transition-all"
             data-testid="achievements-button"
           >
-            🏆 Achievements
+            🏆 {t('quickActions.achievements', 'Achievements')}
           </button>
           <button
             onClick={() => setShowActivityFeed(true)}
             className="flex items-center gap-2 px-3 py-2 bg-gradient-to-r from-blue-400 to-cyan-400 hover:from-blue-500 hover:to-cyan-500 text-white rounded-full text-sm font-medium whitespace-nowrap shadow-lg transition-all"
             data-testid="activity-feed-button"
           >
-            🔥 Live Activity
+            🔥 {t('quickActions.liveActivity', 'Live Activity')}
           </button>
           <button
             onClick={() => setShowCreatePool(true)}
             className="flex items-center gap-2 px-3 py-2 bg-gradient-to-r from-green-400 to-emerald-400 hover:from-green-500 hover:to-emerald-500 text-white rounded-full text-sm font-medium whitespace-nowrap shadow-lg transition-all"
             data-testid="group-pools-button"
           >
-            👥 Group Pools
+            👥 {t('quickActions.groupPools', 'Group Pools')}
           </button>
           {liffService.isInClient() && (
             <button
@@ -315,7 +315,7 @@ function App() {
               }}
               className="flex items-center gap-2 px-3 py-2 bg-gray-700 dark:bg-gray-700 hover:bg-gray-600 dark:hover:bg-gray-600 text-white rounded-full text-sm font-medium whitespace-nowrap shadow-lg transition-colors"
             >
-              📱 Scan QR
+              📱 {t('quickActions.scanQR', 'Scan QR')}
             </button>
           )}
         </div>

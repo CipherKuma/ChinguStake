@@ -130,7 +130,7 @@ export const GroupStakingPool: React.FC<GroupStakingPoolProps> = ({
         <div className="grid grid-cols-3 gap-4 text-center">
           <div>
             <p className="text-2xl font-bold">{pool.participants.length}</p>
-            <p className="text-xs text-white/80">Participants</p>
+            <p className="text-xs text-white/80">{t('groupStaking.participants', 'Participants')}</p>
           </div>
           <div>
             <p className="text-2xl font-bold">{pool.rewards.apy}%</p>
@@ -138,7 +138,7 @@ export const GroupStakingPool: React.FC<GroupStakingPoolProps> = ({
           </div>
           <div>
             <p className="text-2xl font-bold">{pool.rewards.bonusMultiplier}x</p>
-            <p className="text-xs text-white/80">Group Bonus</p>
+            <p className="text-xs text-white/80">{t('groupStaking.groupBonus', 'Group Bonus')}</p>
           </div>
         </div>
       </div>
@@ -429,9 +429,9 @@ export const CreateGroupPool: React.FC<CreateGroupPoolProps> = ({
               onChange={(e) => setFormData({ ...formData, groupType: e.target.value as any })}
               className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-purple-500 dark:bg-gray-800 dark:text-white"
             >
-              <option value="friends">Friends Only</option>
-              <option value="circle">Circle Members</option>
-              <option value="public">Public</option>
+              <option value="friends">{t('groupStaking.friendsOnly', 'Friends Only')}</option>
+              <option value="circle">{t('groupStaking.circleMembers', 'Circle Members')}</option>
+              <option value="public">{t('groupStaking.public', 'Public')}</option>
             </select>
           </div>
           

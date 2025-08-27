@@ -133,7 +133,7 @@ export const SettingsSheet: React.FC<SettingsSheetProps> = ({ isOpen, onClose })
                         disabled={isConnecting}
                         className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
                       >
-                        {isConnecting ? 'Connecting...' : 'Connect Wallet'}
+                        {isConnecting ? t('auth.connecting', 'Connecting...') : t('auth.connectWallet', 'Connect Wallet')}
                       </button>
                     </>
                   )}
@@ -142,32 +142,32 @@ export const SettingsSheet: React.FC<SettingsSheetProps> = ({ isOpen, onClose })
                 <div className="space-y-3">
                   {/* Network Badge */}
                   <div className="flex items-center justify-between">
-                    <span className="text-sm text-gray-600 dark:text-gray-300">Network</span>
+                    <span className="text-sm text-gray-600 dark:text-gray-300">{t('wallet.network', 'Network')}</span>
                     <div className="flex items-center gap-2 px-3 py-1 bg-green-100 dark:bg-green-900/30 rounded-full">
                       <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
                       <span className="text-sm font-medium text-green-700 dark:text-green-400">
-                        Kaia Network
+                        {t('wallet.network', 'Kaia Network')}
                       </span>
                     </div>
                   </div>
 
                   {/* Wallet Type */}
                   <div className="flex items-center justify-between">
-                    <span className="text-sm text-gray-600 dark:text-gray-300">Type</span>
+                    <span className="text-sm text-gray-600 dark:text-gray-300">{t('wallet.type', 'Type')}</span>
                     <span className="text-sm font-medium text-gray-900 dark:text-white">
-                      Browser Wallet
+                      {t('wallet.browserWallet', 'Browser Wallet')}
                     </span>
                   </div>
                   
                   {/* Wallet Address */}
                   <div className="bg-gray-50 dark:bg-gray-800 rounded-lg p-3">
                     <div className="flex items-center justify-between mb-1">
-                      <span className="text-xs text-gray-500 dark:text-gray-400">Address</span>
+                      <span className="text-xs text-gray-500 dark:text-gray-400">{t('wallet.address', 'Address')}</span>
                       <button
                         onClick={() => address && copyToClipboard(address)}
                         className="text-xs text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300"
                       >
-                        {isCopied ? 'Copied!' : 'Copy'}
+                        {isCopied ? t('wallet.copied', 'Copied!') : t('wallet.copy', 'Copy')}
                       </button>
                     </div>
                     <p className="font-mono text-sm text-gray-900 dark:text-white">
@@ -178,12 +178,12 @@ export const SettingsSheet: React.FC<SettingsSheetProps> = ({ isOpen, onClose })
                   {/* Balance */}
                   <div className="bg-gradient-to-r from-kaia-primary/10 to-kaia-secondary/10 rounded-lg p-3">
                     <div className="flex items-center justify-between mb-1">
-                      <p className="text-xs text-gray-600 dark:text-gray-400">Balance</p>
+                      <p className="text-xs text-gray-600 dark:text-gray-400">{t('wallet.balance', 'Balance')}</p>
                       <button
                         onClick={disconnect}
                         className="text-xs text-red-600 dark:text-red-400 hover:text-red-700 dark:hover:text-red-300"
                       >
-                        Disconnect
+                        {t('wallet.disconnect', 'Disconnect')}
                       </button>
                     </div>
                     <p className="text-xl font-bold text-gray-900 dark:text-white">

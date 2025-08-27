@@ -176,7 +176,7 @@ export const StakeModal: React.FC<StakeModalProps> = ({
                   {walletType === 'Browser' && (
                     <>
                       <span className="w-2 h-2 bg-blue-500 rounded-full animate-pulse"></span>
-                      <span className="font-medium text-blue-600 dark:text-blue-400">Browser Wallet</span>
+                      <span className="font-medium text-blue-600 dark:text-blue-400">{t('wallet.browserWallet', 'Browser Wallet')}</span>
                     </>
                   )}
                 </span>
@@ -249,7 +249,7 @@ export const StakeModal: React.FC<StakeModalProps> = ({
                     {needsApproval && (
                       <div className="flex justify-between">
                         <span className="text-gray-600 dark:text-gray-400">Approval needed:</span>
-                        <span className="text-yellow-600 dark:text-yellow-400">Yes</span>
+                        <span className="text-yellow-600 dark:text-yellow-400">{t('staking.yes', 'Yes')}</span>
                       </div>
                     )}
                     {walletType === 'LINE' && (
@@ -279,17 +279,17 @@ export const StakeModal: React.FC<StakeModalProps> = ({
                 variant="outline"
                 className="flex-1"
               >
-                Cancel
+                {t('common.cancel', 'Cancel')}
               </Button>
               <Button
                 onClick={handleStake}
                 disabled={isStaking || (!isConnected && !isStaking)}
                 className="flex-1"
               >
-                {isStaking ? 'Processing...' : 
-                 !isConnected ? 'Connect Wallet' : 
-                 needsApproval ? 'Approve & Stake' :
-                 'Stake USDT'}
+                {isStaking ? t('staking.processing', 'Processing...') : 
+                 !isConnected ? t('wallet.connect', 'Connect Wallet') : 
+                 needsApproval ? t('staking.approveAndStake', 'Approve & Stake') :
+                 t('staking.stakeUSdt', 'Stake USDT')}
               </Button>
             </div>
           </div>

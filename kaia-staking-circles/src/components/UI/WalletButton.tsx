@@ -1,4 +1,5 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { useWallet } from '@/contexts/WalletContext';
 import { Button } from './Button';
 
@@ -17,6 +18,7 @@ export const WalletButton: React.FC<WalletButtonProps> = ({
   showBalance = false,
   showAddress = false,
 }) => {
+  const { t } = useTranslation();
   const { 
     address,
     isConnected,
@@ -52,10 +54,10 @@ export const WalletButton: React.FC<WalletButtonProps> = ({
             <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
             </svg>
-            {isConnecting ? 'Connecting...' : 
-             walletType === 'LINE' ? 'Connect LINE Wallet' :
-             walletType === 'Browser' ? 'Connect Browser Wallet' :
-             'Connect Wallet'}
+            {isConnecting ? t('wallet.connecting', 'Connecting...') : 
+             walletType === 'LINE' ? t('wallet.connectLineWallet', 'Connect LINE Wallet') :
+             walletType === 'Browser' ? t('wallet.connectBrowserWallet', 'Connect Browser Wallet') :
+             t('wallet.connect', 'Connect Wallet')}
           </div>
         </Button>
       </div>
@@ -87,7 +89,7 @@ export const WalletButton: React.FC<WalletButtonProps> = ({
           )}
           {!showAddress && !showBalance && (
             <div className="font-medium text-green-700 dark:text-green-400 flex items-center gap-1">
-              Connected
+              {t('wallet.connected', 'Connected')}
               {walletType === 'LINE' && (
                 <span className="text-xs bg-green-200 dark:bg-green-800 px-1 rounded">LINE</span>
               )}
@@ -103,7 +105,7 @@ export const WalletButton: React.FC<WalletButtonProps> = ({
         variant="outline"
         className="text-red-600 border-red-600 hover:bg-red-50 dark:hover:bg-red-900/20"
       >
-        Disconnect
+        {t('wallet.disconnect', 'Disconnect')}
       </Button>
     </div>
   );

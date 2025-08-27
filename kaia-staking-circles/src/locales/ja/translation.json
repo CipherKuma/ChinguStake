@@ -1,13 +1,37 @@
 {
   "app": {
     "title": "チングステーク",
-    "subtitle": "みんなでソーシャルステーキング"
+    "subtitle": "チングステークへようこそ",
+    "tagline": "ソーシャルステーキングプラットフォーム - 一緒にステーキング、一緒に収益",
+    "welcome": "{{name}}さん、ようこそ！ 👋",
+    "welcomeBack": "{{name}}さん、おかえりなさい！ 👋",
+    "description": "友達と一緒のソーシャルステーキングプラットフォーム",
+    "motto": "一緒にステーキングし、一緒に成長しましょう"
+  },
+  "auth": {
+    "welcomeMessage": "チングステークへようこそ",
+    "loginPrompt": "続けるにはLINEアプリでこのアプリを開いてください",
+    "connectWallet": "ウォレット接続",
+    "connecting": "接続中...",
+    "disconnect": "切断",
+    "connectedWith": "{{type}}で接続済み"
   },
   "navigation": {
     "home": "ホーム",
     "circles": "サークル",
     "staking": "ステーキング",
-    "profile": "プロフィール"
+    "profile": "プロフィール",
+    "leaderboard": "リーダーボード",
+    "settings": "設定"
+  },
+  "quickActions": {
+    "title": "クイックアクション",
+    "dailyRewards": "デイリー報酬",
+    "achievements": "実績",
+    "liveActivity": "ライブアクティビティ",
+    "groupPools": "グループプール",
+    "scanQR": "QRスキャン",
+    "streak": "{{days}}日連続"
   },
   "circle": {
     "create": "サークル作成",
@@ -18,6 +42,14 @@
     "rewards": "報酬",
     "description": "説明",
     "rules": "サークルルール",
+    "yourCircles": "マイサークル",
+    "availableCircles": "参加可能なサークル",
+    "private": "プライベートサークル",
+    "public": "パブリックサークル",
+    "name": "サークル名",
+    "maxMembers": "最大メンバー数",
+    "theme": "文化テーマ",
+    "addRule": "ルール追加",
     "createNew": {
       "title": "新しいサークルを作成",
       "name": "サークル名",
@@ -32,11 +64,23 @@
     "unstake": "アンステーキング",
     "amount": "金額",
     "balance": "残高",
+    "availableBalance": "利用可能残高",
     "stakedAmount": "ステーキング額",
     "availableRewards": "受取可能な報酬",
     "claimRewards": "報酬を受け取る",
     "stakingPeriod": "ステーキング期間",
-    "apy": "年利"
+    "minStake": "最小ステーキング",
+    "maxStake": "最大ステーキング",
+    "apy": "年利",
+    "stakeNow": "今すぐステーキング",
+    "stakeUSdt": "USDTステーキング",
+    "stakeKAIA": "KAIAステーキング",
+    "processing": "処理中...",
+    "approveAndStake": "承認してステーキング",
+    "needsApproval": "承認が必要",
+    "approvalRequired": "承認が必要です",
+    "yes": "はい",
+    "no": "いいえ"
   },
   "member": {
     "profile": "プロフィール",
@@ -44,7 +88,97 @@
     "joinedDate": "参加日",
     "totalStaked": "総ステーキング",
     "rank": "ランク",
-    "invite": "メンバー招待"
+    "invite": "メンバー招待",
+    "inviteFriends": "友達を招待"
+  },
+  "wallet": {
+    "connect": "ウォレット接続",
+    "disconnect": "切断",
+    "connected": "接続済み",
+    "connecting": "接続中...",
+    "network": "ネットワーク",
+    "type": "タイプ",
+    "address": "アドレス",
+    "balance": "残高",
+    "copy": "コピー",
+    "copied": "コピーしました！",
+    "browserWallet": "ブラウザウォレット",
+    "lineWallet": "LINEウォレット",
+    "connectLineWallet": "LINEウォレット接続",
+    "connectBrowserWallet": "ブラウザウォレット接続"
+  },
+  "settings": {
+    "title": "設定",
+    "theme": "テーマ",
+    "language": "言語",
+    "network": "ネットワーク",
+    "account": "アカウント",
+    "light": "ライト",
+    "dark": "ダーク",
+    "system": "システム",
+    "korean": "한국어",
+    "japanese": "日本語",
+    "english": "English"
+  },
+  "leaderboard": {
+    "title": "リーダーボード",
+    "subtitle": "チングステークコミュニティのトップステーカー",
+    "byAmount": "KAIAステーキング",
+    "byHours": "KAIA時間",
+    "contacts": "マイコンタクト",
+    "amountInfo": "すべてのサークルにわたる総KAIAステーキング基準のランキング",
+    "hoursInfo": "KAIA時間 = ステーキング額 × ロック時間。長期ステーカーに報酬！",
+    "contactsInfo": "サークルメンバー間でのあなたのランキングを確認",
+    "stakingTime": "長期ステーカー",
+    "loginRequired": "コンタクトリーダーボードを見るにはログインしてください",
+    "noData": "まだリーダーボードデータがありません"
+  },
+  "achievements": {
+    "title": "実績",
+    "progress": "進捗",
+    "reward": "報酬",
+    "nftReward": "NFT報酬",
+    "firstStake": "初めてのステーキング",
+    "socialButterfly": "ソーシャルバタフライ",
+    "diamondHands": "ダイヤモンドハンド",
+    "whaleStatus": "クジラステータス",
+    "communityLeader": "コミュニティリーダー",
+    "referralMaster": "紹介マスター",
+    "earlyBird": "アーリーバード",
+    "streakMaster": "連続マスター"
+  },
+  "rewards": {
+    "daily": "デイリー報酬",
+    "currentStreak": "現在の連続日数",
+    "totalEarned": "総獲得",
+    "claim": "報酬を受け取る",
+    "nextReward": "次の報酬"
+  },
+  "groupStaking": {
+    "title": "グループステーキングプール",
+    "participants": "参加者",
+    "groupBonus": "グループボーナス",
+    "contribute": "貢献する",
+    "target": "目標",
+    "current": "現在",
+    "deadline": "締切",
+    "daysLeft": "残り{{days}}日",
+    "friendsOnly": "友達のみ",
+    "circleMembers": "サークルメンバー",
+    "public": "パブリック"
+  },
+  "invite": {
+    "title": "友達を招待",
+    "copyLink": "リンクをコピー",
+    "shareLink": "リンクを共有",
+    "inviteLink": "招待リンク",
+    "sendInvite": "招待を送る"
+  },
+  "social": {
+    "justNow": "たった今",
+    "minutesAgo": "{{minutes}}分前",
+    "hoursAgo": "{{hours}}時間前",
+    "daysAgo": "{{days}}日前"
   },
   "common": {
     "loading": "読み込み中...",
@@ -57,12 +191,34 @@
     "edit": "編集",
     "delete": "削除",
     "share": "共有",
-    "copy": "コピー"
+    "copy": "コピー",
+    "view": "表示",
+    "available": "利用可能",
+    "submit": "送信",
+    "next": "次へ",
+    "back": "戻る",
+    "skip": "スキップ",
+    "done": "完了",
+    "yes": "はい",
+    "no": "いいえ",
+    "all": "すべて",
+    "none": "なし",
+    "select": "選択",
+    "search": "検索",
+    "filter": "フィルター",
+    "sort": "並び替え",
+    "refresh": "更新",
+    "more": "もっと見る",
+    "less": "折りたたむ"
   },
   "errors": {
     "network": "ネットワークエラーです。もう一度お試しください。",
     "unauthorized": "アクセス権限がありません",
     "notFound": "見つかりません",
-    "validation": "入力内容を確認してください"
+    "validation": "入力内容を確認してください",
+    "connectionFailed": "ウォレット接続に失敗しました",
+    "transactionFailed": "トランザクションが失敗しました",
+    "insufficientBalance": "残高が不足しています",
+    "userRejected": "ユーザーがトランザクションを拒否しました"
   }
 }

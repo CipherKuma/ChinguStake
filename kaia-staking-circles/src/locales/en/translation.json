@@ -2,17 +2,36 @@
   "app": {
     "title": "Chingu Stake",
     "subtitle": "Welcome to Chingu Stake",
-    "tagline": "Social Staking Platform - Stake Together, Earn Together"
+    "tagline": "Social Staking Platform - Stake Together, Earn Together",
+    "welcome": "Welcome, {{name}}! 👋",
+    "welcomeBack": "Welcome back, {{name}}! 👋",
+    "description": "Social Staking Platform for Friends",
+    "motto": "Stake Together, Grow Together"
   },
   "auth": {
     "welcomeMessage": "Welcome to Chingu Stake",
-    "loginPrompt": "Please open this app in LINE to continue"
+    "loginPrompt": "Please open this app in LINE to continue",
+    "connectWallet": "Connect Wallet",
+    "connecting": "Connecting...",
+    "disconnect": "Disconnect",
+    "connectedWith": "Connected with {{type}}"
   },
   "navigation": {
     "home": "Home",
     "circles": "Circles",
     "staking": "Staking",
-    "profile": "Profile"
+    "profile": "Profile",
+    "leaderboard": "Leaderboard",
+    "settings": "Settings"
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "dailyRewards": "Daily Rewards",
+    "achievements": "Achievements",
+    "liveActivity": "Live Activity",
+    "groupPools": "Group Pools",
+    "scanQR": "Scan QR",
+    "streak": "{{days}} day streak"
   },
   "circle": {
     "create": "Create Circle",
@@ -23,6 +42,14 @@
     "rewards": "Rewards",
     "description": "Description",
     "rules": "Circle Rules",
+    "yourCircles": "Your Circles",
+    "availableCircles": "Available Circles",
+    "private": "Private Circle",
+    "public": "Public Circle",
+    "name": "Circle Name",
+    "maxMembers": "Max Members",
+    "theme": "Cultural Theme",
+    "addRule": "Add Rule",
     "createNew": {
       "title": "Create New Circle",
       "name": "Circle Name",
@@ -37,12 +64,23 @@
     "unstake": "Unstake",
     "amount": "Amount",
     "balance": "Your Balance",
+    "availableBalance": "Available Balance",
     "stakedAmount": "Staked Amount",
     "availableRewards": "Available Rewards",
     "claimRewards": "Claim Rewards",
     "stakingPeriod": "Staking Period",
-    "minStake": "Min Stake (KAIA)",
-    "apy": "APY"
+    "minStake": "Min Stake",
+    "maxStake": "Max Stake",
+    "apy": "APY",
+    "stakeNow": "Stake Now",
+    "stakeUSdt": "Stake USDT",
+    "stakeKAIA": "Stake KAIA",
+    "processing": "Processing...",
+    "approveAndStake": "Approve & Stake",
+    "needsApproval": "Needs Approval",
+    "approvalRequired": "Approval Required",
+    "yes": "Yes",
+    "no": "No"
   },
   "member": {
     "profile": "Profile",
@@ -50,7 +88,97 @@
     "joinedDate": "Joined Date",
     "totalStaked": "Total Staked",
     "rank": "Rank",
-    "invite": "Invite Member"
+    "invite": "Invite Member",
+    "inviteFriends": "Invite Friends"
+  },
+  "wallet": {
+    "connect": "Connect Wallet",
+    "disconnect": "Disconnect",
+    "connected": "Connected",
+    "connecting": "Connecting...",
+    "network": "Network",
+    "type": "Type",
+    "address": "Address",
+    "balance": "Balance",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "browserWallet": "Browser Wallet",
+    "lineWallet": "LINE Wallet",
+    "connectLineWallet": "Connect LINE Wallet",
+    "connectBrowserWallet": "Connect Browser Wallet"
+  },
+  "settings": {
+    "title": "Settings",
+    "theme": "Theme",
+    "language": "Language",
+    "network": "Network",
+    "account": "Account",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "korean": "한국어",
+    "japanese": "日本語",
+    "english": "English"
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "subtitle": "Top stakers in the ChinguStake community",
+    "byAmount": "KAIA Staked",
+    "byHours": "KAIA-Hours",
+    "contacts": "My Contacts",
+    "amountInfo": "Rankings based on total KAIA staked across all circles",
+    "hoursInfo": "KAIA-Hours = Amount staked × Hours locked. Rewards long-term stakers!",
+    "contactsInfo": "See how you rank among your circle members",
+    "stakingTime": "Long-term staker",
+    "loginRequired": "Please log in to see your contacts leaderboard",
+    "noData": "No leaderboard data available yet"
+  },
+  "achievements": {
+    "title": "Achievements",
+    "progress": "Progress",
+    "reward": "Reward",
+    "nftReward": "NFT Reward",
+    "firstStake": "First Stake",
+    "socialButterfly": "Social Butterfly",
+    "diamondHands": "Diamond Hands",
+    "whaleStatus": "Whale Status",
+    "communityLeader": "Community Leader",
+    "referralMaster": "Referral Master",
+    "earlyBird": "Early Bird",
+    "streakMaster": "Streak Master"
+  },
+  "rewards": {
+    "daily": "Daily Rewards",
+    "currentStreak": "Current Streak",
+    "totalEarned": "Total Earned",
+    "claim": "Claim Rewards",
+    "nextReward": "Next Reward"
+  },
+  "groupStaking": {
+    "title": "Group Staking Pool",
+    "participants": "Participants",
+    "groupBonus": "Group Bonus",
+    "contribute": "Contribute",
+    "target": "Target",
+    "current": "Current",
+    "deadline": "Deadline",
+    "daysLeft": "{{days}} days left",
+    "friendsOnly": "Friends Only",
+    "circleMembers": "Circle Members",
+    "public": "Public"
+  },
+  "invite": {
+    "title": "Invite Friends",
+    "copyLink": "Copy Link",
+    "shareLink": "Share Link",
+    "inviteLink": "Invite Link",
+    "sendInvite": "Send Invite"
+  },
+  "social": {
+    "justNow": "Just now",
+    "minutesAgo": "{{minutes}} minutes ago",
+    "hoursAgo": "{{hours}} hours ago",
+    "daysAgo": "{{days}} days ago"
   },
   "common": {
     "loading": "Loading...",
@@ -65,12 +193,32 @@
     "share": "Share",
     "copy": "Copy",
     "view": "View",
-    "available": "available"
+    "available": "available",
+    "submit": "Submit",
+    "next": "Next",
+    "back": "Back",
+    "skip": "Skip",
+    "done": "Done",
+    "yes": "Yes",
+    "no": "No",
+    "all": "All",
+    "none": "None",
+    "select": "Select",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "refresh": "Refresh",
+    "more": "More",
+    "less": "Less"
   },
   "errors": {
     "network": "Network error. Please try again.",
     "unauthorized": "Unauthorized access",
     "notFound": "Not found",
-    "validation": "Please check your input"
+    "validation": "Please check your input",
+    "connectionFailed": "Failed to connect wallet",
+    "transactionFailed": "Transaction failed",
+    "insufficientBalance": "Insufficient balance",
+    "userRejected": "User rejected transaction"
   }
 }

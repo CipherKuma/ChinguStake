@@ -1,13 +1,37 @@
 {
   "app": {
     "title": "친구Stake",
-    "subtitle": "함께하는 소셜 스테이킹"
+    "subtitle": "친구Stake에 오신 것을 환영합니다",
+    "tagline": "소셜 스테이킹 플랫폼 - 함께 스테이킹하고, 함께 수익을",
+    "welcome": "{{name}}님, 환영합니다! 👋",
+    "welcomeBack": "{{name}}님, 다시 오셨네요! 👋",
+    "description": "친구들과 함께하는 소셜 스테이킹 플랫폼",
+    "motto": "함께 스테이킹하고, 함께 성장하세요"
+  },
+  "auth": {
+    "welcomeMessage": "친구Stake에 오신 것을 환영합니다",
+    "loginPrompt": "계속하려면 LINE 앱에서 이 앱을 열어주세요",
+    "connectWallet": "지갑 연결",
+    "connecting": "연결 중...",
+    "disconnect": "연결 해제",
+    "connectedWith": "{{type}}으로 연결됨"
   },
   "navigation": {
     "home": "홈",
     "circles": "서클",
     "staking": "스테이킹",
-    "profile": "프로필"
+    "profile": "프로필",
+    "leaderboard": "리더보드",
+    "settings": "설정"
+  },
+  "quickActions": {
+    "title": "빠른 작업",
+    "dailyRewards": "일일 보상",
+    "achievements": "업적",
+    "liveActivity": "실시간 활동",
+    "groupPools": "그룹 풀",
+    "scanQR": "QR 스캔",
+    "streak": "{{days}}일 연속"
   },
   "circle": {
     "create": "서클 만들기",
@@ -18,6 +42,14 @@
     "rewards": "보상",
     "description": "설명",
     "rules": "서클 규칙",
+    "yourCircles": "나의 서클",
+    "availableCircles": "참여 가능한 서클",
+    "private": "비공개 서클",
+    "public": "공개 서클",
+    "name": "서클 이름",
+    "maxMembers": "최대 멤버 수",
+    "theme": "문화 테마",
+    "addRule": "규칙 추가",
     "createNew": {
       "title": "새 서클 만들기",
       "name": "서클 이름",
@@ -32,11 +64,23 @@
     "unstake": "언스테이킹",
     "amount": "금액",
     "balance": "보유 잔액",
+    "availableBalance": "사용 가능 잔액",
     "stakedAmount": "스테이킹 금액",
     "availableRewards": "받을 수 있는 보상",
     "claimRewards": "보상 받기",
     "stakingPeriod": "스테이킹 기간",
-    "apy": "연 수익률"
+    "minStake": "최소 스테이킹",
+    "maxStake": "최대 스테이킹",
+    "apy": "연 수익률",
+    "stakeNow": "지금 스테이킹",
+    "stakeUSdt": "USDT 스테이킹",
+    "stakeKAIA": "KAIA 스테이킹",
+    "processing": "처리 중...",
+    "approveAndStake": "승인 후 스테이킹",
+    "needsApproval": "승인 필요",
+    "approvalRequired": "승인이 필요합니다",
+    "yes": "예",
+    "no": "아니오"
   },
   "member": {
     "profile": "프로필",
@@ -44,7 +88,97 @@
     "joinedDate": "가입일",
     "totalStaked": "총 스테이킹",
     "rank": "순위",
-    "invite": "멤버 초대"
+    "invite": "멤버 초대",
+    "inviteFriends": "친구 초대"
+  },
+  "wallet": {
+    "connect": "지갑 연결",
+    "disconnect": "연결 해제",
+    "connected": "연결됨",
+    "connecting": "연결 중...",
+    "network": "네트워크",
+    "type": "종류",
+    "address": "주소",
+    "balance": "잔액",
+    "copy": "복사",
+    "copied": "복사됨!",
+    "browserWallet": "브라우저 지갑",
+    "lineWallet": "LINE 지갑",
+    "connectLineWallet": "LINE 지갑 연결",
+    "connectBrowserWallet": "브라우저 지갑 연결"
+  },
+  "settings": {
+    "title": "설정",
+    "theme": "테마",
+    "language": "언어",
+    "network": "네트워크",
+    "account": "계정",
+    "light": "라이트",
+    "dark": "다크",
+    "system": "시스템",
+    "korean": "한국어",
+    "japanese": "日本語",
+    "english": "English"
+  },
+  "leaderboard": {
+    "title": "리더보드",
+    "subtitle": "친구Stake 커뮤니티의 상위 스테이커",
+    "byAmount": "KAIA 스테이킹",
+    "byHours": "KAIA-시간",
+    "contacts": "내 연락처",
+    "amountInfo": "모든 서클에 걸친 총 KAIA 스테이킹 기준 순위",
+    "hoursInfo": "KAIA-시간 = 스테이킹 금액 × 락업 시간. 장기 스테이커에게 보상!",
+    "contactsInfo": "서클 멤버들 사이에서 당신의 순위를 확인하세요",
+    "stakingTime": "장기 스테이커",
+    "loginRequired": "연락처 리더보드를 보려면 로그인하세요",
+    "noData": "아직 리더보드 데이터가 없습니다"
+  },
+  "achievements": {
+    "title": "업적",
+    "progress": "진행률",
+    "reward": "보상",
+    "nftReward": "NFT 보상",
+    "firstStake": "첫 스테이킹",
+    "socialButterfly": "소셜 나비",
+    "diamondHands": "다이아몬드 손",
+    "whaleStatus": "고래 등급",
+    "communityLeader": "커뮤니티 리더",
+    "referralMaster": "추천 마스터",
+    "earlyBird": "얼리버드",
+    "streakMaster": "연속 마스터"
+  },
+  "rewards": {
+    "daily": "일일 보상",
+    "currentStreak": "현재 연속 일수",
+    "totalEarned": "총 획득",
+    "claim": "보상 받기",
+    "nextReward": "다음 보상"
+  },
+  "groupStaking": {
+    "title": "그룹 스테이킹 풀",
+    "participants": "참가자",
+    "groupBonus": "그룹 보너스",
+    "contribute": "기여하기",
+    "target": "목표",
+    "current": "현재",
+    "deadline": "마감일",
+    "daysLeft": "{{days}}일 남음",
+    "friendsOnly": "친구만",
+    "circleMembers": "서클 멤버",
+    "public": "공개"
+  },
+  "invite": {
+    "title": "친구 초대",
+    "copyLink": "링크 복사",
+    "shareLink": "링크 공유",
+    "inviteLink": "초대 링크",
+    "sendInvite": "초대 보내기"
+  },
+  "social": {
+    "justNow": "방금 전",
+    "minutesAgo": "{{minutes}}분 전",
+    "hoursAgo": "{{hours}}시간 전",
+    "daysAgo": "{{days}}일 전"
   },
   "common": {
     "loading": "로딩 중...",
@@ -57,12 +191,34 @@
     "edit": "수정",
     "delete": "삭제",
     "share": "공유",
-    "copy": "복사"
+    "copy": "복사",
+    "view": "보기",
+    "available": "사용 가능",
+    "submit": "제출",
+    "next": "다음",
+    "back": "뒤로",
+    "skip": "건너뛰기",
+    "done": "완료",
+    "yes": "예",
+    "no": "아니오",
+    "all": "전체",
+    "none": "없음",
+    "select": "선택",
+    "search": "검색",
+    "filter": "필터",
+    "sort": "정렬",
+    "refresh": "새로고침",
+    "more": "더보기",
+    "less": "접기"
   },
   "errors": {
     "network": "네트워크 오류입니다. 다시 시도해주세요.",
     "unauthorized": "접근 권한이 없습니다",
     "notFound": "찾을 수 없습니다",
-    "validation": "입력값을 확인해주세요"
+    "validation": "입력값을 확인해주세요",
+    "connectionFailed": "지갑 연결에 실패했습니다",
+    "transactionFailed": "트랜잭션이 실패했습니다",
+    "insufficientBalance": "잔액이 부족합니다",
+    "userRejected": "사용자가 트랜잭션을 거부했습니다"
   }
 }

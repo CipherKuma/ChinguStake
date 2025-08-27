@@ -7,11 +7,13 @@ export default {
   theme: {
     extend: {
       colors: {
-        kaia: {
-          primary: '#FF6B00',
-          secondary: '#FF8C00',
+        chingu: {
+          primary: '#FF6B6B',    // Coral from logo
+          secondary: '#FF8B8B',  // Lighter coral
+          accent: '#FFB3B3',     // Even lighter
           dark: '#1A1A1A',
-          light: '#F5F5F5'
+          light: '#FFF5F5',      // Slight coral tint
+          background: '#FFF9F9'  // Very light coral background
         }
       },
       animation: {

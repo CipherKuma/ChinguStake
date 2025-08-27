@@ -42,12 +42,12 @@ function App() {
 
   if (isInitializing) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-kaia-primary to-kaia-secondary flex items-center justify-center">
+      <div className="min-h-screen bg-gradient-to-br from-chingu-primary to-chingu-secondary flex items-center justify-center">
         <div className="text-center">
           <div className="w-24 h-24 mx-auto mb-8 relative">
             <div className="absolute inset-0 bg-white rounded-full animate-ping opacity-25"></div>
             <div className="relative bg-white rounded-full w-24 h-24 flex items-center justify-center">
-              <span className="text-4xl font-bold text-kaia-primary">K</span>
+              <img src="/chingustake.png" alt="Chingu Stake" className="w-16 h-16 object-contain" />
             </div>
           </div>
           <p className="text-white text-lg">Initializing...</p>
@@ -57,15 +57,13 @@ function App() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-kaia-primary to-kaia-secondary flex items-center justify-center px-4">
+    <div className="min-h-screen bg-gradient-to-br from-chingu-primary to-chingu-secondary flex items-center justify-center px-4">
       <div className="max-w-md w-full">
         <div className="bg-white rounded-2xl shadow-2xl p-8">
           {/* Logo */}
           <div className="text-center mb-8">
-            <div className="w-20 h-20 mx-auto bg-gradient-to-r from-kaia-primary to-kaia-secondary rounded-full flex items-center justify-center mb-4">
-              <span className="text-3xl font-bold text-white">K</span>
-            </div>
-            <h1 className="text-2xl font-bold text-gray-900">KAIA Staking Circles</h1>
+            <img src="/chingustake.png" alt="Chingu Stake" className="w-20 h-20 mx-auto object-contain mb-4" />
+            <h1 className="text-2xl font-bold text-gray-900">Chingu Stake</h1>
             <p className="text-gray-600 mt-2">Social Staking Together</p>
           </div>
 
@@ -73,7 +71,7 @@ function App() {
           <div className="space-y-6">
             <div className="text-center">
               <h2 className="text-lg font-semibold text-gray-800 mb-2">
-                Welcome to KAIA Staking Circles
+                Welcome to Chingu Stake
               </h2>
               <p className="text-sm text-gray-600">
                 Connect with your LINE account to join staking circles and earn rewards together

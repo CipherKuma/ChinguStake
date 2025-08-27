@@ -10,10 +10,12 @@ export const Header: React.FC = () => {
     <header className="mini-app-header bg-white shadow-sm border-b border-gray-200 sticky top-0 z-50">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
-          <div className="flex items-center space-x-2">
-            <div className="w-10 h-10 bg-gradient-to-r from-kaia-primary to-kaia-secondary rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-lg">K</span>
-            </div>
+          <div className="flex items-center space-x-3">
+            <img 
+              src="/chingustake.png" 
+              alt="Chingu Stake" 
+              className="w-10 h-10 object-contain"
+            />
             <h1 className="text-xl font-bold text-gray-900">
               {t('app.title')}
             </h1>
@@ -25,7 +27,7 @@ export const Header: React.FC = () => {
                 onClick={() => changeLanguage('en')}
                 className={`px-3 py-1 rounded text-sm font-medium transition-colors ${
                   currentLanguage === 'en'
-                    ? 'bg-white text-kaia-primary shadow-sm'
+                    ? 'bg-white text-chingu-primary shadow-sm'
                     : 'text-gray-600 hover:text-gray-900'
                 }`}
               >
@@ -35,7 +37,7 @@ export const Header: React.FC = () => {
                 onClick={() => changeLanguage('ko')}
                 className={`px-3 py-1 rounded text-sm font-medium transition-colors ${
                   currentLanguage === 'ko'
-                    ? 'bg-white text-korean-blue shadow-sm'
+                    ? 'bg-white text-chingu-primary shadow-sm'
                     : 'text-gray-600 hover:text-gray-900'
                 }`}
               >
@@ -45,7 +47,7 @@ export const Header: React.FC = () => {
                 onClick={() => changeLanguage('ja')}
                 className={`px-3 py-1 rounded text-sm font-medium transition-colors ${
                   currentLanguage === 'ja'
-                    ? 'bg-white text-japanese-red shadow-sm'
+                    ? 'bg-white text-chingu-primary shadow-sm'
                     : 'text-gray-600 hover:text-gray-900'
                 }`}
               >

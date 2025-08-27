@@ -26,10 +26,10 @@ export const Button: React.FC<ButtonProps> = ({
   };
   
   const variantStyles = {
-    primary: 'bg-kaia-primary text-white hover:bg-kaia-secondary focus:ring-kaia-primary disabled:bg-gray-400',
-    secondary: 'bg-white text-kaia-primary border-2 border-kaia-primary hover:bg-kaia-light focus:ring-kaia-primary disabled:border-gray-400 disabled:text-gray-400',
-    korean: 'bg-korean-blue text-white hover:bg-korean-darkBlue focus:ring-korean-blue disabled:bg-gray-400',
-    japanese: 'bg-japanese-red text-white hover:bg-japanese-indigo focus:ring-japanese-red disabled:bg-gray-400'
+    primary: 'bg-chingu-primary text-white hover:bg-chingu-secondary focus:ring-chingu-primary disabled:bg-gray-400',
+    secondary: 'bg-white dark:bg-gray-800 text-chingu-primary border-2 border-chingu-primary hover:bg-chingu-light dark:hover:bg-gray-700 focus:ring-chingu-primary disabled:border-gray-400 disabled:text-gray-400',
+    korean: 'bg-gray-700 dark:bg-gray-600 text-white hover:bg-gray-600 dark:hover:bg-gray-500 focus:ring-gray-600 disabled:bg-gray-400',
+    japanese: 'bg-gray-700 dark:bg-gray-600 text-white hover:bg-gray-600 dark:hover:bg-gray-500 focus:ring-gray-600 disabled:bg-gray-400'
   };
   
   const widthStyle = fullWidth ? 'w-full' : '';

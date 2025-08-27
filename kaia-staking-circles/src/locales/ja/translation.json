@@ -1,0 +1,68 @@
+{
+  "app": {
+    "title": "KAIAステーキングサークル",
+    "subtitle": "みんなでソーシャルステーキング"
+  },
+  "navigation": {
+    "home": "ホーム",
+    "circles": "サークル",
+    "staking": "ステーキング",
+    "profile": "プロフィール"
+  },
+  "circle": {
+    "create": "サークル作成",
+    "join": "サークル参加",
+    "leave": "サークル退会",
+    "members": "メンバー",
+    "totalStaked": "総ステーキング",
+    "rewards": "報酬",
+    "description": "説明",
+    "rules": "サークルルール",
+    "createNew": {
+      "title": "新しいサークルを作成",
+      "name": "サークル名",
+      "description": "説明",
+      "minStake": "最小ステーキング額",
+      "maxMembers": "最大メンバー数",
+      "submit": "作成"
+    }
+  },
+  "staking": {
+    "stake": "ステーキング",
+    "unstake": "アンステーキング",
+    "amount": "金額",
+    "balance": "残高",
+    "stakedAmount": "ステーキング額",
+    "availableRewards": "受取可能な報酬",
+    "claimRewards": "報酬を受け取る",
+    "stakingPeriod": "ステーキング期間",
+    "apy": "年利"
+  },
+  "member": {
+    "profile": "プロフィール",
+    "contributions": "貢献度",
+    "joinedDate": "参加日",
+    "totalStaked": "総ステーキング",
+    "rank": "ランク",
+    "invite": "メンバー招待"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "success": "成功",
+    "confirm": "確認",
+    "cancel": "キャンセル",
+    "close": "閉じる",
+    "save": "保存",
+    "edit": "編集",
+    "delete": "削除",
+    "share": "共有",
+    "copy": "コピー"
+  },
+  "errors": {
+    "network": "ネットワークエラーです。もう一度お試しください。",
+    "unauthorized": "アクセス権限がありません",
+    "notFound": "見つかりません",
+    "validation": "入力内容を確認してください"
+  }
+}

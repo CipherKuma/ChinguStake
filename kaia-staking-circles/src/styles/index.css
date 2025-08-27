@@ -1,0 +1,46 @@
+/* Import LINE Mini App safe area styles */
+@import './miniapp.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', 'Noto Sans KR', 'Noto Sans JP', system-ui, sans-serif;
+  }
+
+  html {
+    @apply antialiased;
+  }
+
+  body {
+    @apply bg-kaia-light text-gray-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-kaia-primary text-white rounded-lg hover:bg-kaia-secondary transition-colors duration-200 font-medium;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-white text-kaia-primary border-2 border-kaia-primary rounded-lg hover:bg-kaia-light transition-colors duration-200 font-medium;
+  }
+
+  .card-korean {
+    @apply bg-white border border-korean-gray rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200;
+  }
+
+  .card-japanese {
+    @apply bg-white border border-japanese-gray rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200;
+  }
+
+  .gradient-korean {
+    @apply bg-gradient-to-r from-korean-blue to-korean-lightBlue;
+  }
+
+  .gradient-japanese {
+    @apply bg-gradient-to-r from-japanese-indigo to-japanese-red;
+  }
+}

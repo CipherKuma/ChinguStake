@@ -1,0 +1,68 @@
+{
+  "app": {
+    "title": "KAIA Staking Circles",
+    "subtitle": "Social Staking Together"
+  },
+  "navigation": {
+    "home": "Home",
+    "circles": "Circles",
+    "staking": "Staking",
+    "profile": "Profile"
+  },
+  "circle": {
+    "create": "Create Circle",
+    "join": "Join Circle",
+    "leave": "Leave Circle",
+    "members": "Members",
+    "totalStaked": "Total Staked",
+    "rewards": "Rewards",
+    "description": "Description",
+    "rules": "Circle Rules",
+    "createNew": {
+      "title": "Create New Circle",
+      "name": "Circle Name",
+      "description": "Description",
+      "minStake": "Minimum Stake Amount",
+      "maxMembers": "Maximum Members",
+      "submit": "Create"
+    }
+  },
+  "staking": {
+    "stake": "Stake",
+    "unstake": "Unstake",
+    "amount": "Amount",
+    "balance": "Your Balance",
+    "stakedAmount": "Staked Amount",
+    "availableRewards": "Available Rewards",
+    "claimRewards": "Claim Rewards",
+    "stakingPeriod": "Staking Period",
+    "apy": "APY"
+  },
+  "member": {
+    "profile": "Profile",
+    "contributions": "Contributions",
+    "joinedDate": "Joined Date",
+    "totalStaked": "Total Staked",
+    "rank": "Rank",
+    "invite": "Invite Member"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error occurred",
+    "success": "Success",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "share": "Share",
+    "copy": "Copy"
+  },
+  "errors": {
+    "network": "Network error. Please try again.",
+    "unauthorized": "Unauthorized access",
+    "notFound": "Not found",
+    "validation": "Please check your input"
+  }
+}

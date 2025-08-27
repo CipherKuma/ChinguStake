@@ -1,0 +1,73 @@
+/* LINE Mini App Safe Area Styles */
+
+/* Default safe area for normal (portrait) mode */
+.mini-app-container {
+  padding-bottom: 34px;
+  padding-bottom: max(34px, env(safe-area-inset-bottom));
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Safe area for landscape mode */
+@media (orientation: landscape) {
+  .mini-app-container {
+    padding-right: 44px;
+    padding-right: max(44px, env(safe-area-inset-right));
+    padding-bottom: 21px;
+    padding-bottom: max(21px, env(safe-area-inset-bottom));
+    padding-left: 44px;
+    padding-left: max(44px, env(safe-area-inset-left));
+  }
+}
+
+/* iOS notch handling */
+@supports (padding: max(0px)) {
+  .mini-app-header {
+    padding-top: max(12px, env(safe-area-inset-top));
+  }
+  
+  .mini-app-container {
+    padding-top: env(safe-area-inset-top);
+  }
+}
+
+/* Bottom navigation safe area */
+.mini-app-bottom-nav {
+  padding-bottom: 34px;
+  padding-bottom: max(34px, env(safe-area-inset-bottom));
+}
+
+/* Landscape bottom navigation */
+@media (orientation: landscape) {
+  .mini-app-bottom-nav {
+    padding-right: 44px;
+    padding-right: max(44px, env(safe-area-inset-right));
+    padding-bottom: 21px;
+    padding-bottom: max(21px, env(safe-area-inset-bottom));
+    padding-left: 44px;
+    padding-left: max(44px, env(safe-area-inset-left));
+  }
+}
+
+/* Fixed elements need special handling */
+.mini-app-fixed-bottom {
+  bottom: 34px;
+  bottom: max(34px, env(safe-area-inset-bottom));
+}
+
+@media (orientation: landscape) {
+  .mini-app-fixed-bottom {
+    bottom: 21px;
+    bottom: max(21px, env(safe-area-inset-bottom));
+    left: 44px;
+    left: max(44px, env(safe-area-inset-left));
+    right: 44px;
+    right: max(44px, env(safe-area-inset-right));
+  }
+}
+
+/* Loading screen safe area */
+.mini-app-loading {
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  min-height: 100vh;
+}

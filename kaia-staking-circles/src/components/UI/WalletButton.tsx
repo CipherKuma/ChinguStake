@@ -4,7 +4,7 @@ import { Button } from './Button';
 
 interface WalletButtonProps {
   size?: 'sm' | 'md' | 'lg';
-  variant?: 'primary' | 'secondary' | 'outline';
+  variant?: 'primary' | 'secondary' | 'korean' | 'japanese' | 'outline';
   className?: string;
   showBalance?: boolean;
   showAddress?: boolean;

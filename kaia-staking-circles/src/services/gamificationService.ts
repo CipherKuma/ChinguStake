@@ -296,11 +296,15 @@ export class GamificationService {
 
       if (error) throw error;
 
-      return (data || []).map((item, index) => ({
+      return (data || []).map((item: any, index) => ({
         rank: index + 1,
         userId: item.user_id,
-        displayName: item.chingu_stake_users.display_name,
-        pictureUrl: item.chingu_stake_users.picture_url,
+        displayName: Array.isArray(item.chingu_stake_users) ? 
+          item.chingu_stake_users[0]?.display_name || 'Unknown' : 
+          item.chingu_stake_users?.display_name || 'Unknown',
+        pictureUrl: Array.isArray(item.chingu_stake_users) ? 
+          item.chingu_stake_users[0]?.picture_url || '' : 
+          item.chingu_stake_users?.picture_url || '',
         totalStaked: item.total_staked,
         isContact: item.user_id !== userId,
       }));

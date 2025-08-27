@@ -1,11 +1,10 @@
 import React from 'react';
 
 interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: 'primary' | 'secondary' | 'korean' | 'japanese';
+  variant?: 'primary' | 'secondary' | 'korean' | 'japanese' | 'outline';
   size?: 'sm' | 'md' | 'lg';
   loading?: boolean;
-  fullWidth?: boolean;
-}
+  fullWidth?: boolean;}
 
 export const Button: React.FC<ButtonProps> = ({
   variant = 'primary',
@@ -29,7 +28,8 @@ export const Button: React.FC<ButtonProps> = ({
     primary: 'bg-chingu-primary text-white hover:bg-chingu-secondary focus:ring-chingu-primary disabled:bg-gray-400',
     secondary: 'bg-white dark:bg-gray-800 text-chingu-primary border-2 border-chingu-primary hover:bg-chingu-light dark:hover:bg-gray-700 focus:ring-chingu-primary disabled:border-gray-400 disabled:text-gray-400',
     korean: 'bg-gray-700 dark:bg-gray-600 text-white hover:bg-gray-600 dark:hover:bg-gray-500 focus:ring-gray-600 disabled:bg-gray-400',
-    japanese: 'bg-gray-700 dark:bg-gray-600 text-white hover:bg-gray-600 dark:hover:bg-gray-500 focus:ring-gray-600 disabled:bg-gray-400'
+    japanese: 'bg-gray-700 dark:bg-gray-600 text-white hover:bg-gray-600 dark:hover:bg-gray-500 focus:ring-gray-600 disabled:bg-gray-400',
+    outline: 'border-2 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700 focus:ring-gray-500 disabled:border-gray-300 disabled:text-gray-400'
   };
   
   const widthStyle = fullWidth ? 'w-full' : '';

@@ -75,15 +75,15 @@ class LiffService {
 
   // Context & Environment
   getContext(): LiffContext | null {
-    return liff.getContext();
+    return liff.getContext() as LiffContext | null;
   }
 
   isInClient(): boolean {
     return liff.isInClient();
   }
 
-  getOS(): 'ios' | 'android' | 'web' {
-    return liff.getOS();
+  getOS(): 'ios' | 'android' | 'web' | undefined {
+    return liff.getOS() as 'ios' | 'android' | 'web' | undefined;
   }
 
   getLineVersion(): string | null {
@@ -150,7 +150,7 @@ class LiffService {
 
   async requestPermission(permission: 'profile' | 'openid' | 'email'): Promise<boolean> {
     try {
-      await liff.permission.request(permission);
+      await (liff.permission as any).request(permission);
       return true;
     } catch (error) {
       console.error('Permission request failed:', error);

@@ -18,8 +18,8 @@ export const SettingsSheet: React.FC<SettingsSheetProps> = ({ isOpen, onClose })
     address,
     isConnected,
     isConnecting,
-    balance,
-    chainId,
+    kaiaBalance,
+    usdtBalance,
     connect,
     disconnect
   } = useWallet();
@@ -146,7 +146,7 @@ export const SettingsSheet: React.FC<SettingsSheetProps> = ({ isOpen, onClose })
                     <div className="flex items-center gap-2 px-3 py-1 bg-green-100 dark:bg-green-900/30 rounded-full">
                       <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
                       <span className="text-sm font-medium text-green-700 dark:text-green-400">
-                        {chainId === 8217 ? 'Kaia Mainnet' : chainId === 1001 ? 'Kaia Testnet' : 'Unknown Network'}
+                        Kaia Network
                       </span>
                     </div>
                   </div>
@@ -187,7 +187,7 @@ export const SettingsSheet: React.FC<SettingsSheetProps> = ({ isOpen, onClose })
                       </button>
                     </div>
                     <p className="text-xl font-bold text-gray-900 dark:text-white">
-                      {formatNumber(parseFloat(balance), currentLanguage)} KAIA
+                      {formatNumber(parseFloat(usdtBalance), currentLanguage)} USDT
                     </p>
                   </div>
                 </div>

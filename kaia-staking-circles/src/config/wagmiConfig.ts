@@ -87,7 +87,8 @@ export const wagmiConfig = createConfig({
     ] : []),
   ],
   transports: {
-    [selectedChain.id]: http(),
+    [kaiaMainnet.id]: http(),
+    [kaiaTestnet.id]: http(),
   },
 });
 

@@ -261,7 +261,6 @@ class WalletService {
         abi: stakingContractAbi,
         functionName: 'stake',
         args: [BigInt(circleId), valueInWei],
-        value: valueInWei,
       });
 
       // Execute the transaction

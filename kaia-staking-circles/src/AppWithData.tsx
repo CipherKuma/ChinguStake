@@ -442,8 +442,9 @@ function AppWithData() {
       
       {showCreatePool && (
         <CreateGroupPool
+          isOpen={showCreatePool}
           onClose={() => setShowCreatePool(false)}
-          onSubmit={handleCreateGroupPool}
+          onCreate={handleCreateGroupPool}
         />
       )}
     </div>

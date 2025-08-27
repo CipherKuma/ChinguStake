@@ -2,21 +2,21 @@
   "kaiaTestnet": {
     "network": "kaiaTestnet",
     "chainId": "1001",
-    "timestamp": "2025-01-27T13:00:00.000Z",
-    "deployer": "0xYourDeployerAddress",
+    "timestamp": "2025-08-27T14:19:52.954Z",
+    "deployer": "0x0429A2Da7884CA14E53142988D5845952fE4DF6a",
     "contracts": {
       "USDT": {
-        "address": "0x1234567890123456789012345678901234567890",
+        "address": "0x4ab8f50796b059aE5C8b8534afC6bb4c84912ff6",
         "name": "Tether USD",
         "symbol": "USDT",
         "decimals": 6
       },
       "StakingContract": {
-        "address": "0x2345678901234567890123456789012345678901",
+        "address": "0x50751BD8d7b0a84c422DE96A56426a370F31a42D",
         "name": "ChinguStake Staking Contract"
       },
       "CircleContract": {
-        "address": "0x3456789012345678901234567890123456789012",
+        "address": "0x7125e097a72cCf547ED6e9e98bCc09BE3AC61997",
         "name": "ChinguStake Circle Contract"
       }
     },
@@ -28,21 +28,21 @@
   "kaiaMainnet": {
     "network": "kaiaMainnet",
     "chainId": "8217",
-    "timestamp": "2025-01-27T13:00:00.000Z", 
-    "deployer": "0xYourDeployerAddress",
+    "timestamp": "2025-08-27T14:20:31.045Z",
+    "deployer": "0x5121aA62b1f0066c1e9d27B3b5B4E64e0c928a35",
     "contracts": {
       "USDT": {
-        "address": "0x0000000000000000000000000000000000000000",
+        "address": "0x5518562c0A8474C080D3c9dBC5B1AE71a44644E7",
         "name": "Tether USD",
         "symbol": "USDT",
         "decimals": 6
       },
       "StakingContract": {
-        "address": "0x0000000000000000000000000000000000000000",
+        "address": "0x29a8f683f105B0A39A93bDa18C1D1874453598c8",
         "name": "ChinguStake Staking Contract"
       },
       "CircleContract": {
-        "address": "0x0000000000000000000000000000000000000000",
+        "address": "0xeC5b1d97869FB76B2E38F920cd033f26141dF6B7",
         "name": "ChinguStake Circle Contract"
       }
     },

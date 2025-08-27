@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { SettingsSheet } from '@components/Settings/SettingsSheet';
 import { WalletButton } from '@/components/UI/WalletButton';
+import { TestnetMintButton } from '@/components/UI/FreeMintButton';
 
 interface HeaderProps {
   onNavigate?: (page: 'home' | 'leaderboard' | 'create') => void;
@@ -29,6 +30,9 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage = 'home'
             </div>
 
             <div className="flex items-center gap-2">
+              {/* Free Mint Button - Testnet Only */}
+              <TestnetMintButton />
+              
               {/* Wallet Button - only show on larger screens */}
               <div className="hidden sm:block">
                 <WalletButton size="sm" showBalance={true} />

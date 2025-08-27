@@ -24,7 +24,7 @@ export default {
       chainId: 31337
     },
     kaiaTestnet: {
-      url: process.env.KAIA_TESTNET_RPC || "https://public-en-kairos.node.kaia.io",
+      url: "https://public-en-kairos.node.kaia.io",
       chainId: 1001,
       accounts: process.env.PRIVATE_KEY ? [process.env.PRIVATE_KEY] : [],
       gasPrice: 250000000000, // 250 Gwei

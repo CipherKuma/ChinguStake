@@ -1,0 +1,26 @@
+{
+  "network": "kaiaTestnet",
+  "chainId": "1001",
+  "timestamp": "2025-08-27T14:19:52.954Z",
+  "deployer": "0x0429A2Da7884CA14E53142988D5845952fE4DF6a",
+  "contracts": {
+    "USDT": {
+      "address": "0x4ab8f50796b059aE5C8b8534afC6bb4c84912ff6",
+      "name": "Tether USD",
+      "symbol": "USDT",
+      "decimals": 6
+    },
+    "StakingContract": {
+      "address": "0x50751BD8d7b0a84c422DE96A56426a370F31a42D",
+      "name": "ChinguStake Staking Contract"
+    },
+    "CircleContract": {
+      "address": "0x7125e097a72cCf547ED6e9e98bCc09BE3AC61997",
+      "name": "ChinguStake Circle Contract"
+    }
+  },
+  "initialSetup": {
+    "rewardPoolAmount": "10000 USDT",
+    "initialSupply": "100000000 USDT"
+  }
+}

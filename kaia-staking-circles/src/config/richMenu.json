@@ -1,0 +1,89 @@
+{
+  "size": {
+    "width": 2500,
+    "height": 1686
+  },
+  "selected": true,
+  "name": "ChinguStake Main Menu",
+  "chatBarText": "ChinguStake Menu",
+  "areas": [
+    {
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 833,
+        "height": 843
+      },
+      "action": {
+        "type": "uri",
+        "label": "Home",
+        "uri": "https://liff.line.me/${LIFF_ID}"
+      }
+    },
+    {
+      "bounds": {
+        "x": 834,
+        "y": 0,
+        "width": 833,
+        "height": 843
+      },
+      "action": {
+        "type": "uri",
+        "label": "My Stakes",
+        "uri": "https://liff.line.me/${LIFF_ID}/stakes"
+      }
+    },
+    {
+      "bounds": {
+        "x": 1667,
+        "y": 0,
+        "width": 833,
+        "height": 843
+      },
+      "action": {
+        "type": "uri",
+        "label": "Leaderboard",
+        "uri": "https://liff.line.me/${LIFF_ID}/leaderboard"
+      }
+    },
+    {
+      "bounds": {
+        "x": 0,
+        "y": 843,
+        "width": 833,
+        "height": 843
+      },
+      "action": {
+        "type": "uri",
+        "label": "Daily Rewards",
+        "uri": "https://liff.line.me/${LIFF_ID}/daily-rewards"
+      }
+    },
+    {
+      "bounds": {
+        "x": 834,
+        "y": 843,
+        "width": 833,
+        "height": 843
+      },
+      "action": {
+        "type": "uri",
+        "label": "Create Circle",
+        "uri": "https://liff.line.me/${LIFF_ID}/create-circle"
+      }
+    },
+    {
+      "bounds": {
+        "x": 1667,
+        "y": 843,
+        "width": 833,
+        "height": 843
+      },
+      "action": {
+        "type": "uri",
+        "label": "Invite Friends",
+        "uri": "https://liff.line.me/${LIFF_ID}/invite"
+      }
+    }
+  ]
+}

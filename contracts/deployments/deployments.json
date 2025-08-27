@@ -1,0 +1,54 @@
+{
+  "kaiaTestnet": {
+    "network": "kaiaTestnet",
+    "chainId": "1001",
+    "timestamp": "2025-01-27T13:00:00.000Z",
+    "deployer": "0xYourDeployerAddress",
+    "contracts": {
+      "USDT": {
+        "address": "0x1234567890123456789012345678901234567890",
+        "name": "Tether USD",
+        "symbol": "USDT",
+        "decimals": 6
+      },
+      "StakingContract": {
+        "address": "0x2345678901234567890123456789012345678901",
+        "name": "ChinguStake Staking Contract"
+      },
+      "CircleContract": {
+        "address": "0x3456789012345678901234567890123456789012",
+        "name": "ChinguStake Circle Contract"
+      }
+    },
+    "initialSetup": {
+      "rewardPoolAmount": "10000 USDT",
+      "initialSupply": "100000000 USDT"
+    }
+  },
+  "kaiaMainnet": {
+    "network": "kaiaMainnet",
+    "chainId": "8217",
+    "timestamp": "2025-01-27T13:00:00.000Z", 
+    "deployer": "0xYourDeployerAddress",
+    "contracts": {
+      "USDT": {
+        "address": "0x0000000000000000000000000000000000000000",
+        "name": "Tether USD",
+        "symbol": "USDT",
+        "decimals": 6
+      },
+      "StakingContract": {
+        "address": "0x0000000000000000000000000000000000000000",
+        "name": "ChinguStake Staking Contract"
+      },
+      "CircleContract": {
+        "address": "0x0000000000000000000000000000000000000000",
+        "name": "ChinguStake Circle Contract"
+      }
+    },
+    "initialSetup": {
+      "rewardPoolAmount": "10000 USDT",
+      "initialSupply": "100000000 USDT"
+    }
+  }
+}

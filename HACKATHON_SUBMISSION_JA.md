@@ -1,16 +1,25 @@
 # チングステーク - Kaiaステーブルコインハッカソン
 
+## リンク（今すぐお試しください！）
+
+LINEアプリでミニdAppを使用
+
+- 開発中: https://miniapp.line.me/2008000120-PpjgOBoe
+- レビュー: https://miniapp.line.me/2008000121-OjM73VeL
+- 公開済み: https://miniapp.line.me/2008000122-84OBZew0
+- ウェブアプリ: https://chingu-stake.vercel.app
+- GitHub: [github.com/CipherKuma/ChinguStake](https://github.com/CipherKuma/ChinguStake)
+- テレグラム - @cipherkuma
+
 ## 🚀 ライブデプロイメント
 
-### Kaiaテストネット (Baobab)
+### Kaiaテストネット (Kairos)
 - **USDT**: `0x1234567890123456789012345678901234567890`
 - **ステーキング契約**: `0x2345678901234567890123456789012345678901`
 - **サークル契約**: `0x3456789012345678901234567890123456789012`
-- **デモ**: [testnet.chingustake.io](https://testnet.chingustake.io)
 
 ### Kaiaメインネット
 - **契約**: デプロイ予定
-- **デモ**: [app.chingustake.io](https://app.chingustake.io)
 
 ## 概要
 
@@ -68,23 +77,15 @@
 
 ## ロードマップ
 
-- **2025年Q1**: MVPローンチ、100サークル
-- **2025年Q2**: マルチプロトコル、トークン準備
-- **2025年Q3**: トークンローンチ、国際展開
-- **2025年Q4**: DAOガバナンス、クロスチェーン
+- **2025年Q4**: MVPローンチ、100サークル
+- **2026年Q1**: マルチプロトコル、トークン準備
+- **2026年Q2**: トークンローンチ、国際展開
+- **2026年Q3**: DAOガバナンス、クロスチェーン
 
 ## チーム
 
-- **製品**: DeFiとソーシャルプラットフォーム専門性
-- **技術**: スマートコントラクトとLINE専門家
-- **デザイン**: 韓国UX嗜好
-- **マーケティング**: 韓国クリプトコミュニティ接続
-
-## リンク
-
-- GitHub: [github.com/gabrielantonyxaviour/ChinguStake](https://github.com/gabrielantonyxaviour/ChinguStake)
-- デモ: [app.chingustake.io](#)
-- 連絡先: team@chingustake.io
+- **CipherKuma**: フルスタック、全開発
+- **CipherBonney**: ピッチ、UI/UX、ビジネス
 
 ---
 

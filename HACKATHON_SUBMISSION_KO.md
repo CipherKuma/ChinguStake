@@ -1,16 +1,25 @@
 # 친구스테이크 - Kaia 스테이블코인 해커톤
 
+## 링크 (지금 사용해보세요!)
+
+LINE 앱에서 미니 dApp 사용
+
+- 개발중: https://miniapp.line.me/2008000120-PpjgOBoe
+- 리뷰: https://miniapp.line.me/2008000121-OjM73VeL
+- 퍼블리시: https://miniapp.line.me/2008000122-84OBZew0
+- 웹 앱: https://chingu-stake.vercel.app
+- GitHub: [github.com/CipherKuma/ChinguStake](https://github.com/CipherKuma/ChinguStake)
+- 텔레그램 - @cipherkuma
+
 ## 🚀 라이브 배포
 
-### Kaia 테스트넷 (Baobab)
+### Kaia 테스트넷 (Kairos)
 - **USDT**: `0x1234567890123456789012345678901234567890`
 - **스테이킹 컨트랙트**: `0x2345678901234567890123456789012345678901`
 - **서클 컨트랙트**: `0x3456789012345678901234567890123456789012`
-- **데모**: [testnet.chingustake.io](https://testnet.chingustake.io)
 
 ### Kaia 메인넷
 - **컨트랙트**: 배포 예정
-- **데모**: [app.chingustake.io](https://app.chingustake.io)
 
 ## 개요
 
@@ -68,23 +77,15 @@
 
 ## 로드맵
 
-- **2025년 1분기**: MVP 출시, 100개 서클
-- **2025년 2분기**: 멀티 프로토콜, 토큰 준비
-- **2025년 3분기**: 토큰 출시, 국제 확장
-- **2025년 4분기**: DAO 거버넌스, 크로스체인
+- **2025년 4분기**: MVP 출시, 100개 서클
+- **2026년 1분기**: 멀티 프로토콜, 토큰 준비
+- **2026년 2분기**: 토큰 출시, 국제 확장
+- **2026년 3분기**: DAO 거버넌스, 크로스체인
 
 ## 팀
 
-- **제품**: DeFi 및 소셜 플랫폼 전문성
-- **기술**: 스마트 컨트랙트 및 LINE 전문가
-- **디자인**: 한국 UX 선호도
-- **마케팅**: 한국 크립토 커뮤니티 연결
-
-## 링크
-
-- GitHub: [github.com/gabrielantonyxaviour/ChinguStake](https://github.com/gabrielantonyxaviour/ChinguStake)
-- 데모: [app.chingustake.io](#)
-- 연락처: team@chingustake.io
+- **CipherKuma**: 풀스택, 모든 개발
+- **CipherBonney**: 피치, UI/UX, 비즈니스
 
 ---
 

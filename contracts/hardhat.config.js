@@ -24,15 +24,15 @@ export default {
       chainId: 31337
     },
     kaiaTestnet: {
-      url: "https://public-en-kairos.node.kaia.io",
+      url: process.env.KAIA_TESTNET_RPC || "https://public-en-kairos.node.kaia.io",
       chainId: 1001,
       accounts: process.env.PRIVATE_KEY ? [process.env.PRIVATE_KEY] : [],
       gasPrice: 250000000000, // 250 Gwei
     },
     kaiaMainnet: {
-      url: "https://public-en.node.kaia.io",
+      url: process.env.KAIA_MAINNET_RPC || "https://public-en.node.kaia.io",
       chainId: 8217,
-      accounts: process.env.PRIVATE_KEY ? [process.env.PRIVATE_KEY] : [],
+      accounts: process.env.MAINNET_PRIVATE_KEY ? [process.env.MAINNET_PRIVATE_KEY] : [],
       gasPrice: 250000000000, // 250 Gwei
     }
   },

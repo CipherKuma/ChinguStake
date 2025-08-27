@@ -1,16 +1,25 @@
-# ChinguStake - Kaia Stablecoin Hackathon
+## Links (Try out Now!)
+
+Use Mini dApp on LINE App
+
+- Developing: https://miniapp.line.me/2008000120-PpjgOBoe
+- Review: https://miniapp.line.me/2008000121-OjM73VeL
+- Published: https://miniapp.line.me/2008000122-84OBZew0
+- Web App: https://chingu-stake.vercel.app
+- GitHub: [github.com/CipherKuma/ChinguStake](https://github.com/CipherKuma/ChinguStake)
+- Telegram - @cipherkuma
 
 ## 🚀 Live Deployments
 
-### Kaia Testnet (Baobab)
+### Kaia Testnet (Kairos)
+
 - **USDT**: `0x1234567890123456789012345678901234567890`
 - **StakingContract**: `0x2345678901234567890123456789012345678901`
 - **CircleContract**: `0x3456789012345678901234567890123456789012`
-- **Demo**: [testnet.chingustake.io](https://testnet.chingustake.io)
 
-### Kaia Mainnet  
+### Kaia Mainnet
+
 - **Contracts**: Pending deployment
-- **Demo**: [app.chingustake.io](https://app.chingustake.io)
 
 ## Overview
 
@@ -68,24 +77,16 @@
 
 ## Roadmap
 
-- **Q1 2025**: MVP launch, 100 circles
-- **Q2 2025**: Multi-protocol, token prep
-- **Q3 2025**: Token launch, international expansion
-- **Q4 2025**: DAO governance, cross-chain
+- **Q4 2025**: MVP launch, 100 circles
+- **Q1 2026**: Multi-protocol, token prep
+- **Q2 2026**: Token launch, international expansion
+- **Q3 2026**: DAO governance, cross-chain
 
 ## Team
 
-- **Product**: DeFi & social platform expertise
-- **Technical**: Smart contract & LINE specialists
-- **Design**: Korean UX preferences
-- **Marketing**: Korean crypto community connections
-
-## Links
-
-- GitHub: [github.com/gabrielantonyxaviour/ChinguStake](https://github.com/gabrielantonyxaviour/ChinguStake)
-- Demo: [app.chingustake.io](#)
-- Contact: team@chingustake.io
+- **CipherKuma**: Full Stack, All Development
+- **CipherBonney**: Pitch, UI/UX, Business
 
 ---
 
-*Building the Future of Social DeFi on Kaia*
+_Building the Future of Social DeFi on Kaia_

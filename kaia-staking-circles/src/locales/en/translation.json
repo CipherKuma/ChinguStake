@@ -1,7 +1,12 @@
 {
   "app": {
     "title": "Chingu Stake",
-    "subtitle": "Social Staking Together"
+    "subtitle": "Welcome to Chingu Stake",
+    "tagline": "Social Staking Platform - Stake Together, Earn Together"
+  },
+  "auth": {
+    "welcomeMessage": "Welcome to Chingu Stake",
+    "loginPrompt": "Please open this app in LINE to continue"
   },
   "navigation": {
     "home": "Home",
@@ -36,6 +41,7 @@
     "availableRewards": "Available Rewards",
     "claimRewards": "Claim Rewards",
     "stakingPeriod": "Staking Period",
+    "minStake": "Min Stake (KAIA)",
     "apy": "APY"
   },
   "member": {
@@ -57,7 +63,9 @@
     "edit": "Edit",
     "delete": "Delete",
     "share": "Share",
-    "copy": "Copy"
+    "copy": "Copy",
+    "view": "View",
+    "available": "available"
   },
   "errors": {
     "network": "Network error. Please try again.",

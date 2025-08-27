@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: 'class',
   content: [
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
@@ -7,6 +8,12 @@ export default {
   theme: {
     extend: {
       colors: {
+        kaia: {
+          primary: '#00D4AA',    // Kaia brand primary
+          secondary: '#00A88A',  // Darker shade
+          light: '#E6FFF9',      // Light background
+          dark: '#008066',       // Dark shade
+        },
         korean: {
           blue: '#003478',
           red: '#C60C30',

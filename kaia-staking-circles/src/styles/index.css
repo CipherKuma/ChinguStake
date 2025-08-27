@@ -15,32 +15,44 @@
   }
 
   body {
-    @apply bg-kaia-light text-gray-900;
+    @apply bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-white transition-colors;
   }
 }
 
 @layer components {
   .btn-primary {
-    @apply px-6 py-3 bg-kaia-primary text-white rounded-lg hover:bg-kaia-secondary transition-colors duration-200 font-medium;
+    @apply px-6 py-3 bg-chingu-primary text-white rounded-lg hover:bg-chingu-secondary transition-colors duration-200 font-medium;
   }
 
   .btn-secondary {
-    @apply px-6 py-3 bg-white text-kaia-primary border-2 border-kaia-primary rounded-lg hover:bg-kaia-light transition-colors duration-200 font-medium;
+    @apply px-6 py-3 bg-white dark:bg-gray-800 text-chingu-primary border-2 border-chingu-primary rounded-lg hover:bg-chingu-light dark:hover:bg-gray-700 transition-colors duration-200 font-medium;
   }
 
   .card-korean {
-    @apply bg-white border border-korean-gray rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200;
+    @apply bg-white dark:bg-gray-800 border border-korean-gray dark:border-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200;
   }
 
   .card-japanese {
-    @apply bg-white border border-japanese-gray rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200;
+    @apply bg-white dark:bg-gray-800 border border-japanese-gray dark:border-gray-700 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200;
   }
 
   .gradient-korean {
-    @apply bg-gradient-to-r from-korean-blue to-korean-lightBlue;
+    @apply bg-gradient-to-r from-gray-600 to-gray-500;
   }
 
   .gradient-japanese {
-    @apply bg-gradient-to-r from-japanese-indigo to-japanese-red;
+    @apply bg-gradient-to-r from-gray-600 to-gray-500;
+  }
+  
+  .gradient-chingu {
+    @apply bg-gradient-to-r from-chingu-primary to-chingu-secondary;
+  }
+  
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+  
+  .safe-area-top {
+    padding-top: env(safe-area-inset-top, 0);
   }
 }
